@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sparse Cache Bypass Research"
+type: software
+authors:
+  - family-names: Khacha
+    given-names: Anes
+    affiliation: "University of Calgary"
+    website: "https://aneskhacha.com"
+repository-code: "https://github.com/AABCEH112358/sparse-cache-bypass-research"
+url: "https://aneskhacha.com/papers/sparse-cache-bypass.pdf"
+keywords:
+  - cache bypass
+  - sparse neural networks
+  - cache pollution
+  - memory locality
+  - trace-driven simulation
+preferred-citation:
+  type: report
+  title: "When Does Selective Cache Bypass Help Sparse Neural Network Inference?"
+  authors:
+    - family-names: Khacha
+      given-names: Anes
+  institution:
+    name: "Department of Electrical and Software Engineering, University of Calgary"
+    city: Calgary
+    region: Alberta
+    country: CA
+  year: 2026
+references:
+  - type: report
+    title: "Quantifying and Exploiting Access Pattern Locality in Cache Memory for Machine Learning Workload"
+    authors:
+      - family-names: Hossain
+        given-names: Afnan
+      - family-names: Khacha
+        given-names: Anes
+      - family-names: Izuogu
+        given-names: Julia
+      - family-names: Generato
+        given-names: Julianne Reese
+    institution:
+      name: "Department of Electrical and Software Engineering, University of Calgary"
+    year: 2026
+    month: 8
+    notes: "ENCM 369 course project report, Group 3"
