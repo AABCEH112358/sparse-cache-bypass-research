@@ -30,8 +30,7 @@ Run in this order. Each one reads the files the one before it saves.
 
 ### results/
 
-- `runs/small/` and `runs/large/`: the output of `pipeline.py` for the two model sizes, used for the numbers in the paper. Each holds the log, the learning-rate and decay sweeps, the pruning record, `traces.json` with the cache results, and the model checkpoints (`dense.pt`, `dense_ft.pt`, `pruned_*.pt`, `ckpt_main.pt`).
-- `pipeline_results/small/` and `pipeline_results/large/`: logs and JSON from another full run of `pipeline.py` (no checkpoints). Its numbers differ slightly from `runs/`. TODO(Anes): say what this run is for.
+- `runs/small/` and `runs/large/`: the output of `pipeline.py` for the two model sizes. These are the runs reported in the paper. Each holds the log, the learning-rate and decay sweeps, the pruning record, `traces.json` with the cache results, and the model checkpoints (`dense.pt`, `dense_ft.pt`, `pruned_*.pt`, `ckpt_main.pt`).
 - `results.json`, `figA_act_vs_batch.png`, `figB_assumptions.png`, `figC_cycles.png`: from `trace_bypass.ipynb`.
 - `fig_prune_cost.png`: from `prune.ipynb`.
 
