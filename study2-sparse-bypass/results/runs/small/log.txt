@@ -1,0 +1,414 @@
+[12:13:10] ======================================================================
+[12:13:10] pipeline start  tag=small  hidden=300  targets=[0.5, 0.7, 0.9, 0.95]  batches=[1, 2, 4, 8, 16]  smoke=False  threads=4
+[12:13:47] ======================================================================
+[12:13:47] pipeline start  tag=small  hidden=300  targets=[0.5, 0.7, 0.9, 0.95]  batches=[1, 2, 4, 8, 16]  smoke=False  threads=4
+[12:13:47] data: train 182,625  dev 22,655  test 22,866
+[12:13:47] [1] learning-rate sweep: [0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.4], 10,000 steps each
+[12:13:47]     model has 23,697 parameters
+[12:13:48]    sweep lr=0.005: 4.3 ms/step -> this run ~0.7 min
+[12:13:49]    sweep lr=0.005: step   2,000/10,000  minibatch loss 2.2542
+[12:13:51]    sweep lr=0.005: step   4,000/10,000  minibatch loss 2.5645
+[12:13:52]    sweep lr=0.005: step   6,000/10,000  minibatch loss 2.0686
+[12:13:53]    sweep lr=0.005: step   8,000/10,000  minibatch loss 2.1573
+[12:13:54]    sweep lr=0.005: step  10,000/10,000  minibatch loss 2.4091
+[12:13:54]     lr=0.005  dev loss 2.3496
+[12:13:54]    sweep lr=0.01: 0.6 ms/step -> this run ~0.1 min
+[12:13:55]    sweep lr=0.01: step   2,000/10,000  minibatch loss 2.1850
+[12:13:56]    sweep lr=0.01: step   4,000/10,000  minibatch loss 2.5100
+[12:13:57]    sweep lr=0.01: step   6,000/10,000  minibatch loss 2.0109
+[12:13:58]    sweep lr=0.01: step   8,000/10,000  minibatch loss 2.1015
+[12:13:59]    sweep lr=0.01: step  10,000/10,000  minibatch loss 2.3601
+[12:13:59]     lr=0.01   dev loss 2.2912
+[12:13:59]    sweep lr=0.02: 0.6 ms/step -> this run ~0.1 min
+[12:14:00]    sweep lr=0.02: step   2,000/10,000  minibatch loss 2.1192
+[12:14:02]    sweep lr=0.02: step   4,000/10,000  minibatch loss 2.4481
+[12:14:03]    sweep lr=0.02: step   6,000/10,000  minibatch loss 1.9655
+[12:14:04]    sweep lr=0.02: step   8,000/10,000  minibatch loss 2.0542
+[12:14:05]    sweep lr=0.02: step  10,000/10,000  minibatch loss 2.2869
+[12:14:05]     lr=0.02   dev loss 2.2384
+[12:14:05]    sweep lr=0.05: 0.6 ms/step -> this run ~0.1 min
+[12:14:06]    sweep lr=0.05: step   2,000/10,000  minibatch loss 2.0486
+[12:14:07]    sweep lr=0.05: step   4,000/10,000  minibatch loss 2.3773
+[12:14:08]    sweep lr=0.05: step   6,000/10,000  minibatch loss 1.8880
+[12:14:09]    sweep lr=0.05: step   8,000/10,000  minibatch loss 2.0070
+[12:14:10]    sweep lr=0.05: step  10,000/10,000  minibatch loss 2.1888
+[12:14:10]     lr=0.05   dev loss 2.1917
+[12:14:10]    sweep lr=0.1: 0.7 ms/step -> this run ~0.1 min
+[12:14:11]    sweep lr=0.1: step   2,000/10,000  minibatch loss 1.9900
+[12:14:12]    sweep lr=0.1: step   4,000/10,000  minibatch loss 2.3273
+[12:14:13]    sweep lr=0.1: step   6,000/10,000  minibatch loss 1.8023
+[12:14:15]    sweep lr=0.1: step   8,000/10,000  minibatch loss 1.9949
+[12:14:16]    sweep lr=0.1: step  10,000/10,000  minibatch loss 2.1351
+[12:14:16]     lr=0.1    dev loss 2.1799
+[12:14:16]    sweep lr=0.2: 0.8 ms/step -> this run ~0.1 min
+[12:14:17]    sweep lr=0.2: step   2,000/10,000  minibatch loss 1.9582
+[12:14:18]    sweep lr=0.2: step   4,000/10,000  minibatch loss 2.3099
+[12:14:19]    sweep lr=0.2: step   6,000/10,000  minibatch loss 1.7636
+[12:14:20]    sweep lr=0.2: step   8,000/10,000  minibatch loss 2.0276
+[12:14:21]    sweep lr=0.2: step  10,000/10,000  minibatch loss 2.1152
+[12:14:21]     lr=0.2    dev loss 2.1879
+[12:14:21]    sweep lr=0.4: 0.6 ms/step -> this run ~0.1 min
+[12:14:22]    sweep lr=0.4: step   2,000/10,000  minibatch loss 2.0094
+[12:14:23]    sweep lr=0.4: step   4,000/10,000  minibatch loss 2.2842
+[12:14:24]    sweep lr=0.4: step   6,000/10,000  minibatch loss 1.8851
+[12:14:25]    sweep lr=0.4: step   8,000/10,000  minibatch loss 2.0794
+[12:14:26]    sweep lr=0.4: step  10,000/10,000  minibatch loss 2.1954
+[12:14:26]     lr=0.4    dev loss 2.2337
+[12:14:26]     best lr = 0.1
+[12:14:26] [2] main training: 100,000 steps at lr 0.1
+[12:14:26]    main: 0.6 ms/step -> this run ~1.0 min
+[12:14:37]    main: step  20,000/100,000  minibatch loss 2.0071
+[12:14:48]    main: step  40,000/100,000  minibatch loss 1.9583
+[12:14:58]    main: step  60,000/100,000  minibatch loss 2.0097
+[12:15:11]    main: step  80,000/100,000  minibatch loss 1.8876
+[12:15:22]    main: step 100,000/100,000  minibatch loss 1.9830
+[12:15:22]     dev loss after main training 2.1205
+[12:15:22] [3] decay sweep: continue 50,000 steps at each of [0.03333, 0.01, 0.00333, 0.001]
+[12:15:22]    decay lr=0.03333: 0.7 ms/step -> this run ~0.6 min
+[12:15:28]    decay lr=0.03333: step  10,000/50,000  minibatch loss 1.8371
+[12:15:33]    decay lr=0.03333: step  20,000/50,000  minibatch loss 1.9156
+[12:15:39]    decay lr=0.03333: step  30,000/50,000  minibatch loss 2.1269
+[12:15:44]    decay lr=0.03333: step  40,000/50,000  minibatch loss 1.7640
+[12:15:51]    decay lr=0.03333: step  50,000/50,000  minibatch loss 1.7292
+[12:15:51]     decayed lr=0.03333  dev loss 2.0801
+[12:15:51]    decay lr=0.01000: 0.7 ms/step -> this run ~0.6 min
+[12:15:56]    decay lr=0.01000: step  10,000/50,000  minibatch loss 1.8313
+[12:16:03]    decay lr=0.01000: step  20,000/50,000  minibatch loss 1.8939
+[12:16:12]    decay lr=0.01000: step  30,000/50,000  minibatch loss 2.1192
+[12:16:23]    decay lr=0.01000: step  40,000/50,000  minibatch loss 1.7685
+[12:16:29]    decay lr=0.01000: step  50,000/50,000  minibatch loss 1.6926
+[12:16:30]     decayed lr=0.01000  dev loss 2.0521
+[12:16:30]    decay lr=0.00333: 0.8 ms/step -> this run ~0.7 min
+[12:16:37]    decay lr=0.00333: step  10,000/50,000  minibatch loss 1.8448
+[12:16:43]    decay lr=0.00333: step  20,000/50,000  minibatch loss 1.8923
+[12:16:49]    decay lr=0.00333: step  30,000/50,000  minibatch loss 2.1258
+[12:16:56]    decay lr=0.00333: step  40,000/50,000  minibatch loss 1.7700
+[12:17:01]    decay lr=0.00333: step  50,000/50,000  minibatch loss 1.6724
+[12:17:01]     decayed lr=0.00333  dev loss 2.0430
+[12:17:02]    decay lr=0.00100: 1.1 ms/step -> this run ~0.9 min
+[12:17:07]    decay lr=0.00100: step  10,000/50,000  minibatch loss 1.8541
+[12:17:13]    decay lr=0.00100: step  20,000/50,000  minibatch loss 1.8935
+[12:17:19]    decay lr=0.00100: step  30,000/50,000  minibatch loss 2.1344
+[12:17:24]    decay lr=0.00100: step  40,000/50,000  minibatch loss 1.7622
+[12:17:30]    decay lr=0.00100: step  50,000/50,000  minibatch loss 1.6663
+[12:17:30]     decayed lr=0.00100  dev loss 2.0430
+[12:17:30]     dense model: dev 2.0430  test 2.0318
+[12:17:30] [4] gradual pruning through [0.2, 0.35, 0.5, 0.6, 0.7, 0.8, 0.85, 0.9, 0.93, 0.95]; 4,000 steps at lr 0.05 after each step, 6,000 at lr 0.001 before saving
+[12:17:30]    dense control: 0.7 ms/step -> this run ~0.4 min
+[12:17:34]    dense control: step   8,000/40,000  minibatch loss 1.7300
+[12:17:39]    dense control: step  16,000/40,000  minibatch loss 1.9170
+[12:17:43]    dense control: step  24,000/40,000  minibatch loss 1.8496
+[12:17:48]    dense control: step  32,000/40,000  minibatch loss 2.1561
+[12:17:52]    dense control: step  40,000/40,000  minibatch loss 2.1240
+[12:17:52]    dense control polish: 0.7 ms/step -> this run ~0.1 min
+[12:17:53]    dense control polish: step   1,200/6,000  minibatch loss 1.6130
+[12:17:54]    dense control polish: step   2,400/6,000  minibatch loss 1.5877
+[12:17:54]    dense control polish: step   3,600/6,000  minibatch loss 1.6567
+[12:17:55]    dense control polish: step   4,800/6,000  minibatch loss 1.7653
+[12:17:56]    dense control polish: step   6,000/6,000  minibatch loss 1.6906
+[12:17:56]     dense control  dev 2.0557  test 2.0464
+[12:17:56]    prune 20%: 1.0 ms/step -> this run ~0.1 min
+[12:17:57]    prune 20%: step     800/4,000  minibatch loss 2.2249
+[12:17:57]    prune 20%: step   1,600/4,000  minibatch loss 1.6708
+[12:17:58]    prune 20%: step   2,400/4,000  minibatch loss 1.9819
+[12:17:58]    prune 20%: step   3,200/4,000  minibatch loss 2.1999
+[12:17:59]    prune 20%: step   4,000/4,000  minibatch loss 1.7417
+[12:17:59]     level 20%  dev 2.0682  W1 kept 80.0%  W2 kept 80.0%
+[12:17:59]    prune 35%: 0.6 ms/step -> this run ~0.0 min
+[12:17:59]    prune 35%: step     800/4,000  minibatch loss 1.9867
+[12:18:00]    prune 35%: step   1,600/4,000  minibatch loss 2.2959
+[12:18:00]    prune 35%: step   2,400/4,000  minibatch loss 1.7974
+[12:18:00]    prune 35%: step   3,200/4,000  minibatch loss 2.0866
+[12:18:01]    prune 35%: step   4,000/4,000  minibatch loss 1.7546
+[12:18:01]     level 35%  dev 2.0792  W1 kept 65.0%  W2 kept 65.0%
+[12:18:01]    prune 50%: 0.6 ms/step -> this run ~0.0 min
+[12:18:01]    prune 50%: step     800/4,000  minibatch loss 1.9358
+[12:18:02]    prune 50%: step   1,600/4,000  minibatch loss 1.8285
+[12:18:02]    prune 50%: step   2,400/4,000  minibatch loss 2.0779
+[12:18:03]    prune 50%: step   3,200/4,000  minibatch loss 2.1395
+[12:18:03]    prune 50%: step   4,000/4,000  minibatch loss 2.0336
+[12:18:03]     level 50%  dev 2.0988  W1 kept 50.0%  W2 kept 50.0%
+[12:18:03]    polish 50%: 0.7 ms/step -> this run ~0.1 min
+[12:18:04]    polish 50%: step   1,200/6,000  minibatch loss 1.9433
+[12:18:05]    polish 50%: step   2,400/6,000  minibatch loss 2.0924
+[12:18:05]    polish 50%: step   3,600/6,000  minibatch loss 1.8765
+[12:18:06]    polish 50%: step   4,800/6,000  minibatch loss 1.8292
+[12:18:07]    polish 50%: step   6,000/6,000  minibatch loss 2.0371
+[12:18:07]     saved pruned_50.pt: dev 2.0829  test 2.0691
+[12:18:07]    prune 60%: 0.8 ms/step -> this run ~0.1 min
+[12:18:08]    prune 60%: step     800/4,000  minibatch loss 2.2872
+[12:18:08]    prune 60%: step   1,600/4,000  minibatch loss 1.8714
+[12:18:09]    prune 60%: step   2,400/4,000  minibatch loss 2.0877
+[12:18:09]    prune 60%: step   3,200/4,000  minibatch loss 1.9530
+[12:18:10]    prune 60%: step   4,000/4,000  minibatch loss 1.7104
+[12:18:10]     level 60%  dev 2.1154  W1 kept 40.0%  W2 kept 40.0%
+[12:18:10]    prune 70%: 0.6 ms/step -> this run ~0.0 min
+[12:18:10]    prune 70%: step     800/4,000  minibatch loss 2.3635
+[12:18:11]    prune 70%: step   1,600/4,000  minibatch loss 2.0233
+[12:18:11]    prune 70%: step   2,400/4,000  minibatch loss 2.1052
+[12:18:11]    prune 70%: step   3,200/4,000  minibatch loss 2.1860
+[12:18:12]    prune 70%: step   4,000/4,000  minibatch loss 2.4599
+[12:18:12]     level 70%  dev 2.1398  W1 kept 30.0%  W2 kept 30.0%
+[12:18:12]    polish 70%: 0.6 ms/step -> this run ~0.1 min
+[12:18:13]    polish 70%: step   1,200/6,000  minibatch loss 2.0678
+[12:18:13]    polish 70%: step   2,400/6,000  minibatch loss 2.0745
+[12:18:14]    polish 70%: step   3,600/6,000  minibatch loss 2.0564
+[12:18:15]    polish 70%: step   4,800/6,000  minibatch loss 2.0035
+[12:18:16]    polish 70%: step   6,000/6,000  minibatch loss 2.2644
+[12:18:16]     saved pruned_70.pt: dev 2.1312  test 2.1289
+[12:18:16]    prune 80%: 0.6 ms/step -> this run ~0.0 min
+[12:18:16]    prune 80%: step     800/4,000  minibatch loss 2.2738
+[12:18:17]    prune 80%: step   1,600/4,000  minibatch loss 2.2518
+[12:18:17]    prune 80%: step   2,400/4,000  minibatch loss 1.9381
+[12:18:18]    prune 80%: step   3,200/4,000  minibatch loss 2.1994
+[12:18:18]    prune 80%: step   4,000/4,000  minibatch loss 2.3827
+[12:18:18]     level 80%  dev 2.1864  W1 kept 20.0%  W2 kept 20.0%
+[12:18:19]    prune 85%: 0.7 ms/step -> this run ~0.0 min
+[12:18:19]    prune 85%: step     800/4,000  minibatch loss 2.1976
+[12:18:19]    prune 85%: step   1,600/4,000  minibatch loss 2.3766
+[12:18:20]    prune 85%: step   2,400/4,000  minibatch loss 1.9196
+[12:18:20]    prune 85%: step   3,200/4,000  minibatch loss 2.0917
+[12:18:21]    prune 85%: step   4,000/4,000  minibatch loss 2.2416
+[12:18:21]     level 85%  dev 2.2013  W1 kept 15.0%  W2 kept 15.0%
+[12:18:21]    prune 90%: 0.7 ms/step -> this run ~0.0 min
+[12:18:21]    prune 90%: step     800/4,000  minibatch loss 2.2671
+[12:18:22]    prune 90%: step   1,600/4,000  minibatch loss 2.2022
+[12:18:22]    prune 90%: step   2,400/4,000  minibatch loss 2.1212
+[12:18:23]    prune 90%: step   3,200/4,000  minibatch loss 2.2669
+[12:18:23]    prune 90%: step   4,000/4,000  minibatch loss 2.2756
+[12:18:23]     level 90%  dev 2.2428  W1 kept 10.0%  W2 kept 10.0%
+[12:18:23]    polish 90%: 0.7 ms/step -> this run ~0.1 min
+[12:18:24]    polish 90%: step   1,200/6,000  minibatch loss 2.1208
+[12:18:25]    polish 90%: step   2,400/6,000  minibatch loss 2.1123
+[12:18:26]    polish 90%: step   3,600/6,000  minibatch loss 2.2744
+[12:18:27]    polish 90%: step   4,800/6,000  minibatch loss 2.1289
+[12:18:28]    polish 90%: step   6,000/6,000  minibatch loss 2.0502
+[12:18:28]     saved pruned_90.pt: dev 2.2399  test 2.2395
+[12:18:28]    prune 93%: 0.9 ms/step -> this run ~0.1 min
+[12:18:29]    prune 93%: step     800/4,000  minibatch loss 2.2379
+[12:18:29]    prune 93%: step   1,600/4,000  minibatch loss 2.0824
+[12:18:30]    prune 93%: step   2,400/4,000  minibatch loss 2.3387
+[12:18:31]    prune 93%: step   3,200/4,000  minibatch loss 1.9864
+[12:18:31]    prune 93%: step   4,000/4,000  minibatch loss 2.0713
+[12:18:31]     level 93%  dev 2.2667  W1 kept 7.0%  W2 kept 7.0%
+[12:18:31]    prune 95%: 0.8 ms/step -> this run ~0.1 min
+[12:18:32]    prune 95%: step     800/4,000  minibatch loss 2.4764
+[12:18:32]    prune 95%: step   1,600/4,000  minibatch loss 2.0270
+[12:18:33]    prune 95%: step   2,400/4,000  minibatch loss 2.2676
+[12:18:34]    prune 95%: step   3,200/4,000  minibatch loss 2.4822
+[12:18:34]    prune 95%: step   4,000/4,000  minibatch loss 2.3806
+[12:18:35]     level 95%  dev 2.2882  W1 kept 5.0%  W2 kept 5.0%
+[12:18:35]    polish 95%: 0.8 ms/step -> this run ~0.1 min
+[12:18:35]    polish 95%: step   1,200/6,000  minibatch loss 2.4438
+[12:18:36]    polish 95%: step   2,400/6,000  minibatch loss 2.5358
+[12:18:38]    polish 95%: step   3,600/6,000  minibatch loss 2.0138
+[12:18:39]    polish 95%: step   4,800/6,000  minibatch loss 2.1780
+[12:18:40]    polish 95%: step   6,000/6,000  minibatch loss 2.2459
+[12:18:40]     saved pruned_95.pt: dev 2.2862  test 2.2883
+[12:18:40]     model        target  actual   dev     test    perplexity  W1 kept  W2 kept
+[12:18:40]     dense_ft        0%    0.0%  2.0557  2.0464      7.74   100.0%  100.0%
+[12:18:40]     pruned_50      50%   50.0%  2.0829  2.0691      7.92    50.0%   50.0%
+[12:18:40]     pruned_70      70%   70.0%  2.1312  2.1289      8.41    30.0%   30.0%
+[12:18:40]     pruned_90      90%   90.0%  2.2399  2.2395      9.39    10.0%   10.0%
+[12:18:40]     pruned_95      95%   95.0%  2.2862  2.2883      9.86     5.0%    5.0%
+[12:18:40] [5] traces: batches [1, 2, 4, 8, 16], 3 consecutive batches each, cache {'num_lines': 256, 'associativity': 4, 'block_size': 64, 'replacement': 'LRU'}
+[12:18:41]      dense dense  B=1   done in 1s
+[12:18:42]      dense dense  B=2   done in 1s
+[12:18:44]      dense dense  B=4   done in 2s
+[12:18:48]      dense dense  B=8   done in 4s
+[12:18:55]      dense dense  B=16  done in 7s
+[12:18:55]        50% gather B=1   done in 0s
+[12:18:56]        50% gather B=2   done in 0s
+[12:18:57]        50% gather B=4   done in 1s
+[12:18:59]        50% gather B=8   done in 2s
+[12:19:02]        50% gather B=16  done in 4s
+[12:19:03]        50% csr    B=1   done in 0s
+[12:19:03]        50% csr    B=2   done in 1s
+[12:19:04]        50% csr    B=4   done in 1s
+[12:19:06]        50% csr    B=8   done in 2s
+[12:19:10]        50% csr    B=16  done in 4s
+[12:19:10]        70% gather B=1   done in 0s
+[12:19:10]        70% gather B=2   done in 0s
+[12:19:11]        70% gather B=4   done in 1s
+[12:19:12]        70% gather B=8   done in 1s
+[12:19:14]        70% gather B=16  done in 2s
+[12:19:15]        70% csr    B=1   done in 0s
+[12:19:15]        70% csr    B=2   done in 0s
+[12:19:16]        70% csr    B=4   done in 1s
+[12:19:17]        70% csr    B=8   done in 1s
+[12:19:19]        70% csr    B=16  done in 2s
+[12:19:19]        90% gather B=1   done in 0s
+[12:19:20]        90% gather B=2   done in 0s
+[12:19:20]        90% gather B=4   done in 0s
+[12:19:20]        90% gather B=8   done in 0s
+[12:19:21]        90% gather B=16  done in 1s
+[12:19:21]        90% csr    B=1   done in 0s
+[12:19:21]        90% csr    B=2   done in 0s
+[12:19:22]        90% csr    B=4   done in 0s
+[12:19:22]        90% csr    B=8   done in 0s
+[12:19:23]        90% csr    B=16  done in 1s
+[12:19:23]        95% gather B=1   done in 0s
+[12:19:23]        95% gather B=2   done in 0s
+[12:19:23]        95% gather B=4   done in 0s
+[12:19:23]        95% gather B=8   done in 0s
+[12:19:24]        95% gather B=16  done in 1s
+[12:19:24]        95% csr    B=1   done in 0s
+[12:19:24]        95% csr    B=2   done in 0s
+[12:19:24]        95% csr    B=4   done in 0s
+[12:19:24]        95% csr    B=8   done in 0s
+[12:19:25]        95% csr    B=16  done in 0s
+[12:19:25]     max executor error: 7.105427357601002e-15
+[12:19:25]     model  fmt     B   act base  act det  act orc   room  w-hit  w-share  bypassed
+[12:19:25]     dense  dense    1    99.88%    99.88%    99.97%   0.08   93.7%    32.8%         0
+[12:19:25]     dense  dense    2    99.91%    99.91%    99.97%   0.07   93.7%    19.6%         0
+[12:19:25]     dense  dense    4    99.92%    99.92%    99.98%   0.06   93.7%    10.9%         0
+[12:19:25]     dense  dense    8    99.92%    99.92%    99.98%   0.07   93.7%     5.8%         0
+[12:19:25]     dense  dense   16    98.16%    98.16%    98.28%   0.12   93.7%     3.0%         0
+[12:19:25]       50%  gather   1    99.77%    99.77%    99.93%   0.16   87.5%    32.3%         0
+[12:19:25]       50%  gather   2    99.82%    99.82%    99.95%   0.13   87.5%    19.3%         0
+[12:19:25]       50%  gather   4    99.84%    99.84%    99.96%   0.12   87.5%    10.7%         0
+[12:19:25]       50%  gather   8    99.83%    99.83%    99.96%   0.13   87.5%     5.6%         0
+[12:19:25]       50%  gather  16    96.41%    96.41%    96.64%   0.23   87.5%     2.9%         0
+[12:19:25]       50%  csr      1    99.76%    99.76%    99.93%   0.17   93.7%    48.9%         0
+[12:19:25]       50%  csr      2    99.81%    99.81%    99.95%   0.14   93.7%    32.3%         0
+[12:19:25]       50%  csr      4    99.83%    99.83%    99.96%   0.12   93.7%    19.3%         0
+[12:19:25]       50%  csr      8    99.84%    99.84%    99.96%   0.13   93.7%    10.7%         0
+[12:19:25]       50%  csr     16    96.40%    96.40%    96.64%   0.24   93.7%     5.6%         0
+[12:19:25]       70%  gather   1    99.63%    99.63%    99.89%   0.26   79.3%    31.7%         0
+[12:19:25]       70%  gather   2    99.70%    99.70%    99.92%   0.21   79.3%    18.9%         0
+[12:19:25]       70%  gather   4    99.73%    99.73%    99.93%   0.20   79.3%    10.4%         0
+[12:19:25]       70%  gather   8    99.73%    99.73%    99.94%   0.21   79.3%     5.5%         0
+[12:19:25]       70%  gather  16    94.33%    94.33%    94.74%   0.40   79.3%     2.8%         0
+[12:19:25]       70%  csr      1    99.70%    99.70%    99.89%   0.19   93.7%    48.2%         0
+[12:19:25]       70%  csr      2    99.77%    99.77%    99.92%   0.15   93.7%    31.7%         0
+[12:19:25]       70%  csr      4    99.78%    99.78%    99.93%   0.15   93.7%    18.9%         0
+[12:19:25]       70%  csr      8    99.76%    99.76%    99.94%   0.18   93.7%    10.4%         0
+[12:19:25]       70%  csr     16    94.47%    94.47%    94.74%   0.27   93.7%     5.5%         0
+[12:19:25]       90%  gather   1    99.14%    99.14%    99.71%   0.58   51.5%    28.9%         0
+[12:19:25]       90%  gather   2    99.32%    99.32%    99.78%   0.45   51.5%    16.9%         0
+[12:19:25]       90%  gather   4    99.37%    99.37%    99.82%   0.45   51.5%     9.2%         0
+[12:19:25]       90%  gather   8    99.32%    99.32%    99.84%   0.52   51.5%     4.8%         0
+[12:19:25]       90%  gather  16    91.43%    91.43%    92.67%   1.23   51.5%     2.5%         0
+[12:19:25]       90%  csr      1    99.45%    99.45%    99.71%   0.26   93.7%    44.9%         0
+[12:19:25]       90%  csr      2    99.62%    99.62%    99.78%   0.16   93.7%    28.9%         0
+[12:19:25]       90%  csr      4    99.72%    99.72%    99.82%   0.10   93.7%    16.9%         0
+[12:19:25]       90%  csr      8    99.65%    99.65%    99.84%   0.19   93.7%     9.2%         0
+[12:19:25]       90%  csr     16    92.20%    92.20%    92.67%   0.46   93.7%     4.8%         0
+[12:19:25]       95%  gather   1    98.79%    98.79%    99.51%   0.72   35.3%    25.6%         0
+[12:19:25]       95%  gather   2    99.05%    99.05%    99.62%   0.57   35.3%    14.7%         0
+[12:19:25]       95%  gather   4    99.13%    99.13%    99.69%   0.56   35.3%     7.9%         0
+[12:19:25]       95%  gather   8    98.91%    98.91%    99.73%   0.82   35.3%     4.1%         0
+[12:19:25]       95%  gather  16    92.03%    92.03%    93.45%   1.43   35.3%     2.1%         0
+[12:19:25]       95%  csr      1    99.51%    99.51%    99.51%   0.00   97.9%    40.7%         0
+[12:19:25]       95%  csr      2    99.62%    99.62%    99.62%   0.00   97.9%    25.6%         0
+[12:19:25]       95%  csr      4    99.64%    99.64%    99.69%   0.05   96.9%    14.7%         0
+[12:19:25]       95%  csr      8    99.50%    99.50%    99.73%   0.22   93.7%     7.9%         0
+[12:19:25]       95%  csr     16    93.03%    93.03%    93.45%   0.42   93.7%     4.1%         0
+[12:19:25] pipeline finished in 5.6 min. Results in runs/small/
+[12:53:18] ======================================================================
+[12:53:18] pipeline start  tag=small  hidden=300  targets=[0.5, 0.7, 0.9, 0.95]  batches=[1, 2, 4, 8, 16]  smoke=False  threads=4
+[12:53:19] data: train 182,625  dev 22,655  test 22,866
+[12:53:19] [1] skip: learning-rate sweep done, best lr = 0.1
+[12:53:19] [2] skip: main training done
+[12:53:19] [3] skip: decay sweep done, best decayed lr = 0.001
+[12:53:19] [4] skip: pruning done
+[12:53:19]     model        target  actual   dev     test    perplexity  W1 kept  W2 kept
+[12:53:19]     dense_ft        0%    0.0%  2.0557  2.0464      7.74   100.0%  100.0%
+[12:53:19]     pruned_50      50%   50.0%  2.0829  2.0691      7.92    50.0%   50.0%
+[12:53:19]     pruned_70      70%   70.0%  2.1312  2.1289      8.41    30.0%   30.0%
+[12:53:19]     pruned_90      90%   90.0%  2.2399  2.2395      9.39    10.0%   10.0%
+[12:53:19]     pruned_95      95%   95.0%  2.2862  2.2883      9.86     5.0%    5.0%
+[12:53:19] [5] traces: batches [1, 2, 4, 8, 16], 3 consecutive batches each, cache {'num_lines': 256, 'associativity': 4, 'block_size': 64, 'replacement': 'LRU'}
+[12:53:20]      dense dense  B=1   done in 0s
+[12:53:20]      dense dense  B=2   done in 1s
+[12:53:22]      dense dense  B=4   done in 1s
+[12:53:24]      dense dense  B=8   done in 3s
+[12:53:29]      dense dense  B=16  done in 5s
+[12:53:29]        50% gather B=1   done in 0s
+[12:53:30]        50% gather B=2   done in 0s
+[12:53:30]        50% gather B=4   done in 1s
+[12:53:32]        50% gather B=8   done in 1s
+[12:53:34]        50% gather B=16  done in 3s
+[12:53:35]        50% csr    B=1   done in 0s
+[12:53:35]        50% csr    B=2   done in 0s
+[12:53:36]        50% csr    B=4   done in 1s
+[12:53:37]        50% csr    B=8   done in 1s
+[12:53:40]        50% csr    B=16  done in 3s
+[12:53:40]        70% gather B=1   done in 0s
+[12:53:40]        70% gather B=2   done in 0s
+[12:53:41]        70% gather B=4   done in 0s
+[12:53:41]        70% gather B=8   done in 1s
+[12:53:43]        70% gather B=16  done in 2s
+[12:53:43]        70% csr    B=1   done in 0s
+[12:53:43]        70% csr    B=2   done in 0s
+[12:53:44]        70% csr    B=4   done in 0s
+[12:53:45]        70% csr    B=8   done in 1s
+[12:53:46]        70% csr    B=16  done in 2s
+[12:53:47]        90% gather B=1   done in 0s
+[12:53:47]        90% gather B=2   done in 0s
+[12:53:47]        90% gather B=4   done in 0s
+[12:53:47]        90% gather B=8   done in 0s
+[12:53:48]        90% gather B=16  done in 1s
+[12:53:48]        90% csr    B=1   done in 0s
+[12:53:48]        90% csr    B=2   done in 0s
+[12:53:48]        90% csr    B=4   done in 0s
+[12:53:48]        90% csr    B=8   done in 0s
+[12:53:49]        90% csr    B=16  done in 1s
+[12:53:49]        95% gather B=1   done in 0s
+[12:53:49]        95% gather B=2   done in 0s
+[12:53:49]        95% gather B=4   done in 0s
+[12:53:49]        95% gather B=8   done in 0s
+[12:53:50]        95% gather B=16  done in 0s
+[12:53:50]        95% csr    B=1   done in 0s
+[12:53:50]        95% csr    B=2   done in 0s
+[12:53:50]        95% csr    B=4   done in 0s
+[12:53:50]        95% csr    B=8   done in 0s
+[12:53:51]        95% csr    B=16  done in 0s
+[12:53:51]     max executor error: 7.105427357601002e-15
+[12:53:51]     model  fmt     B   act base  act det  act orc   room  w-hit  w-share  bypassed
+[12:53:51]     dense  dense    1    99.93%    99.93%    99.98%   0.05   93.7%    32.8%         0
+[12:53:51]     dense  dense    2    99.93%    99.93%    99.98%   0.05   93.7%    19.7%         0
+[12:53:51]     dense  dense    4    99.93%    99.93%    99.98%   0.05   93.7%    10.9%         0
+[12:53:51]     dense  dense    8    99.92%    99.92%    99.98%   0.06   93.7%     5.8%         0
+[12:53:51]     dense  dense   16    98.14%    98.14%    98.26%   0.11   93.7%     3.0%         0
+[12:53:51]       50%  gather   1    99.86%    99.86%    99.96%   0.10   87.5%    32.3%         0
+[12:53:51]       50%  gather   2    99.87%    99.87%    99.97%   0.10   87.5%    19.4%         0
+[12:53:51]       50%  gather   4    99.86%    99.86%    99.97%   0.10   87.5%    10.8%         0
+[12:53:51]       50%  gather   8    99.84%    99.84%    99.97%   0.12   87.5%     5.7%         0
+[12:53:51]       50%  gather  16    96.34%    96.34%    96.56%   0.23   87.5%     2.9%         0
+[12:53:51]       50%  csr      1    99.85%    99.85%    99.96%   0.11   93.7%    49.3%         0
+[12:53:51]       50%  csr      2    99.86%    99.86%    99.97%   0.11   93.7%    32.8%         0
+[12:53:51]       50%  csr      4    99.86%    99.86%    99.97%   0.11   93.7%    19.7%         0
+[12:53:51]       50%  csr      8    99.82%    99.82%    99.97%   0.15   93.7%    10.9%         0
+[12:53:51]       50%  csr     16    96.30%    96.30%    96.56%   0.26   93.5%     5.8%         0
+[12:53:51]       70%  gather   1    99.78%    99.78%    99.94%   0.17   79.3%    31.7%         0
+[12:53:51]       70%  gather   2    99.78%    99.78%    99.94%   0.16   79.3%    19.0%         0
+[12:53:51]       70%  gather   4    99.77%    99.77%    99.95%   0.17   79.3%    10.6%         0
+[12:53:51]       70%  gather   8    99.74%    99.74%    99.95%   0.20   79.3%     5.6%         0
+[12:53:51]       70%  gather  16    94.16%    94.16%    94.56%   0.40   79.3%     2.9%         0
+[12:53:51]       70%  csr      1    99.83%    99.83%    99.94%   0.11   93.7%    48.8%         0
+[12:53:51]       70%  csr      2    99.85%    99.85%    99.94%   0.10   93.7%    32.5%         0
+[12:53:51]       70%  csr      4    99.82%    99.82%    99.95%   0.12   93.7%    19.5%         0
+[12:53:51]       70%  csr      8    99.77%    99.77%    99.95%   0.17   93.7%    10.8%         0
+[12:53:51]       70%  csr     16    94.23%    94.23%    94.56%   0.33   93.4%     5.7%         0
+[12:53:51]       90%  gather   1    99.51%    99.51%    99.84%   0.33   51.5%    28.9%         0
+[12:53:51]       90%  gather   2    99.52%    99.52%    99.85%   0.33   51.5%    17.3%         0
+[12:53:51]       90%  gather   4    99.46%    99.46%    99.85%   0.39   51.5%     9.6%         0
+[12:53:51]       90%  gather   8    99.33%    99.33%    99.85%   0.53   51.5%     5.1%         0
+[12:53:51]       90%  gather  16    90.81%    90.81%    92.11%   1.29   51.5%     2.6%         0
+[12:53:51]       90%  csr      1    99.82%    99.82%    99.84%   0.03   93.7%    46.7%         0
+[12:53:51]       90%  csr      2    99.80%    99.80%    99.85%   0.04   93.7%    31.1%         0
+[12:53:51]       90%  csr      4    99.81%    99.81%    99.85%   0.04   93.7%    18.6%         0
+[12:53:51]       90%  csr      8    99.65%    99.65%    99.85%   0.20   93.7%    10.3%         0
+[12:53:51]       90%  csr     16    91.56%    91.56%    92.11%   0.54   93.1%     5.5%         0
+[12:53:51]       95%  gather   1    99.41%    99.41%    99.72%   0.31   35.3%    25.6%         0
+[12:53:51]       95%  gather   2    99.35%    99.35%    99.73%   0.37   35.3%    15.3%         0
+[12:53:51]       95%  gather   4    99.25%    99.25%    99.73%   0.48   35.3%     8.5%         0
+[12:53:51]       95%  gather   8    98.88%    98.88%    99.74%   0.86   35.3%     4.5%         0
+[12:53:51]       95%  gather  16    91.08%    91.08%    92.66%   1.58   35.3%     2.3%         0
+[12:53:51]       95%  csr      1    99.72%    99.72%    99.72%   0.00   97.9%    44.2%         0
+[12:53:51]       95%  csr      2    99.73%    99.73%    99.73%   0.00   97.9%    29.4%         0
+[12:53:51]       95%  csr      4    99.71%    99.71%    99.73%   0.03   95.4%    17.6%         0
+[12:53:51]       95%  csr      8    99.55%    99.55%    99.74%   0.18   93.6%     9.8%         0
+[12:53:51]       95%  csr     16    92.08%    92.08%    92.66%   0.59   93.2%     5.2%         0
+[12:53:51] pipeline finished in 0.5 min. Results in runs/small/
