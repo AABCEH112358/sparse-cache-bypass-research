@@ -48,7 +48,7 @@ Study 1 showed the detector works when cache pollution is present by constructio
 
 **When bypass pays off.** The read-once stream must genuinely miss, the reused working set must nearly fill the cache, and the read-once stream must be a meaningful share of traffic.
 
-**Paper:** [papers/sparse-cache-bypass.pdf](papers/sparse-cache-bypass.pdf) · **Code:** coming soon (see [study2-sparse-bypass](study2-sparse-bypass/)).
+**Paper:** [papers/sparse-cache-bypass.pdf](papers/sparse-cache-bypass.pdf) · **Code:** [study2-sparse-bypass/code](study2-sparse-bypass/code/) (see the [Study 2 README](study2-sparse-bypass/README.md) for how to run it).
 
 **Acknowledgment.** Study 2 builds on the ENCM 369 Group 3 study by Afnan Hossain, Anes Khacha, Julia Izuogu and Julianne Reese Generato.
 
@@ -57,7 +57,7 @@ Study 1 showed the detector works when cache pollution is present by constructio
 ```
 papers/                 the Study 2 paper (PDF)
 study1-locality/        Study 1 summary and code status
-study2-sparse-bypass/   Study 2 summary and code status
+study2-sparse-bypass/   Study 2 code, notebooks, results and models
 CITATION.cff            citation metadata
 ```
 
